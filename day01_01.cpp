@@ -37,5 +37,5 @@ static long long solve(const std::vector<int>& values) {
 }
 
 int main(int argc, char* argv[]) {
-    std::cout << solve(read_input(argc > 1 ? argv[1] : "input_01_01.txt")) << "\n";
+    std::cout << solve(read_input(argc > 1 ? argv[1] : "input_01.txt")) << "\n";
 }
